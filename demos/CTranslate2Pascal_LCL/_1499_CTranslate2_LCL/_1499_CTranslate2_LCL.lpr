@@ -32,6 +32,7 @@ uses
   {$ENDIF}
   SysUtils, Classes, Interfaces, Forms,
   _1499_CTranslate2_LCLForm;
+{$R *.res}
 
 var
   Path, Msg: string;
